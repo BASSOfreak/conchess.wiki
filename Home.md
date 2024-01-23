@@ -79,5 +79,5 @@ collision detection/line of sight
 --> how far can pieces move
 --> are pieces checking opponent king
 
-
-
+Move
+* defined as piece doing the move and square where it goes
