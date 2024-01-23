@@ -47,13 +47,13 @@ making a move
 * `check_at_turn_start` is active --> check if king would still be in check after move
 * if both tests are ok, allow move, else ask for different move
 
-how to detect check mate and draw?
-all possible moves lead to a check
-draw
+how to detect check mate and draw?  
+all possible moves lead to a check  
+draw  
 * `check_at_turn_start` flag is off
-check mate
+check mate  
 * `check_at_turn_start` flag is on
---> detecting draw and check mate is the same, just starting condition is different.
+--> detecting draw and check mate is the same, just starting condition is different.  
 * create list of all possible moves
 * for each move
     * create temporary board
