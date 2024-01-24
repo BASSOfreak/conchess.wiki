@@ -64,6 +64,11 @@ check mate
         * knights that are more that 3 squares away
         * rooks that arent in the same rank or file
         * bishops that are in the same rank or file
+* initially, no piece can check the king
+* therefore only upon moving a piece is it necessary to check whether that piece might check the king in its current position
+* also, whenever the king is moved, checking for check is necessary
+    * is the current move allowed at all (ie are there pieces that can get to that position)
+    * are there covered checks, then move is legal but those pieces have to be identified
 
 Castling
 * 4 castle flags (one for each color and direction)
@@ -75,9 +80,17 @@ test for check
 * check if piece could take kings square
 * activate `check_at_turn_start` flag
 
-collision detection/line of sight
---> how far can pieces move
---> are pieces checking opponent king
+collision detection
+* how far can pieces move
+* pieces can only move until something is in their way
 
 Move
-* defined as piece doing the move and square where it goes
+* defined as piece doing the move and square where it goes^
+
+move engine
+* must know:
+    * isWhite
+    * current square (unless its relative moves)
+    * surrounding pieces (for pawns diagonal move)
+    * states of other pieces (has rook moved so that king can't castle)
+    * for sightlines position of other pieces
