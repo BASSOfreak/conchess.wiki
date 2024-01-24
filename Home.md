@@ -20,21 +20,21 @@ pieces
 
 moving for pieces
 each piece has a move-set based on its type and color (color is only relevant for pawns)
-rook
-* can change either rank or file
-knight
-* three along one dimension and then two in the other 
-bishop
-* change both rank and file at the same time --> diagonal
-queen
-* either like rook or like bishop
-pawn
-* one forward
-* one diagonal forward for eating pieces
-* turn into any other piece when reaching the opposite rank
-* do the en passant thing
-king
-* one square in any direction
+* rook
+    * can change either rank or file
+* knight
+    * three along one dimension and then two in the other 
+* bishop
+    * change both rank and file at the same time --> diagonal
+* queen
+    * either like rook or like bishop
+* pawn
+    * one forward
+    * one diagonal forward for eating pieces
+    * turn into any other piece when reaching the opposite rank
+    * do the en passant thing
+* king
+    * one square in any direction
 
 turning pieces and positions into visualization and FEN
 visualization and FEN can be done at the same time:
